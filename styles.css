@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+
+nav .logo i {
+    rotate: 25deg;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+}
+
+
+
+.common-btn {
+    padding: 8px 25px;
+}
+
+/* Hamburger / Close button */
+.menu-btn {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    z-index: 1000;
+    transition: ease-in-out 1s;
+    transform: 1s;
+}
+
+section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.Services{
+overflow:auto
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    nav ul {
+        position: absolute;
+        top: 60px;
+        left: -100%;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        transition: left 0.3s ease;
+        padding: 20px 0;
+    }
+
+    nav ul.active {
+        left: 0;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}
